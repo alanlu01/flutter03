@@ -1,0 +1,29 @@
+{
+  "" : {
+    "diagnostics" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/Runner-primary.dia",
+    "emit-module-dependencies" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/Runner-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/Runner-primary-emit-module.dia",
+    "pch" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/Runner-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/Runner-primary.swiftdeps"
+  },
+  "/Users/alanlu01/DEV/flutter03ebook/ios/Runner/AppDelegate.swift" : {
+    "const-values" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/AppDelegate.swiftconstvalues",
+    "dependencies" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/AppDelegate.d",
+    "diagnostics" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/AppDelegate.dia",
+    "index-unit-output-path" : "/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/AppDelegate.o",
+    "llvm-bc" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/AppDelegate.bc",
+    "object" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/AppDelegate.o",
+    "swift-dependencies" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/AppDelegate.swiftdeps",
+    "swiftmodule" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/AppDelegate~partial.swiftmodule"
+  },
+  "/Users/alanlu01/DEV/flutter03ebook/ios/Runner/SceneDelegate.swift" : {
+    "const-values" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/SceneDelegate.swiftconstvalues",
+    "dependencies" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/SceneDelegate.d",
+    "diagnostics" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/SceneDelegate.dia",
+    "index-unit-output-path" : "/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/SceneDelegate.o",
+    "llvm-bc" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/SceneDelegate.bc",
+    "object" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/SceneDelegate.o",
+    "swift-dependencies" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/SceneDelegate.swiftdeps",
+    "swiftmodule" : "/Users/alanlu01/DEV/flutter03ebook/ios/build/Runner.build/Debug-iphonesimulator/Runner.build/Objects-normal/x86_64/SceneDelegate~partial.swiftmodule"
+  }
+}

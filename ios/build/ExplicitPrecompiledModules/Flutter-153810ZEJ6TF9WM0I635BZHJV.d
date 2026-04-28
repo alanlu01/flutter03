@@ -1,0 +1,26 @@
+moduledependenciestarget: \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Modules/module.modulemap \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/Flutter.h \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/FlutterAppDelegate.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.4.sdk/System/Library/Frameworks/UIKit.framework/Modules/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.4.sdk/System/Library/Frameworks/Foundation.framework/Modules/module.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.4.sdk/usr/include/DarwinFoundation1.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.4.sdk/System/Library/Frameworks/UserNotifications.framework/Modules/module.modulemap \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/FlutterMacros.h \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/FlutterPlugin.h \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/FlutterBinaryMessenger.h \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/FlutterChannels.h \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/FlutterCodecs.h \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/FlutterPlatformViews.h \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/FlutterSceneLifeCycle.h \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/FlutterTexture.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.4.sdk/System/Library/Frameworks/CoreMedia.framework/Modules/module.modulemap \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/FlutterCallbackCache.h \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/FlutterDartProject.h \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/FlutterEngine.h \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/FlutterEngineGroup.h \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/FlutterHeadlessDartRunner.h \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/FlutterPluginAppLifeCycleDelegate.h \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/FlutterSceneDelegate.h \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/FlutterViewController.h \
+  /Users/alanlu01/DEV/flutter03ebook/ios/build/Debug-iphonesimulator/Flutter.framework/Headers/FlutterHourFormat.h
